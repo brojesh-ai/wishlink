@@ -1,6 +1,6 @@
 # wishlink
 
-![wishlink](media/footer.png)
+![wishlink](footer.png)
 
 Your own wishlist website, built and kept up to date by Claude. Send it a product link or a photo; it finds the Indian price, where to buy it, a short description, why it's worth owning, buy links and clean photos, and keeps a running ₹ total of what it takes to own it all.
 
@@ -33,7 +33,8 @@ Your own wishlist website, built and kept up to date by Claude. Send it a produc
 
 ## What's in this repository
 - `wishlink.skill` — the skill, ready to add to Claude
-- `skill/` — the same skill unpacked: `SKILL.md` (instructions for Claude), `GUIDE.md`, the page template, fonts and scripts
+- `SKILL.md`, `GUIDE.md`, `template.html` and the scripts — what's inside the skill, for anyone curious
 - `index.html` — an empty wishlink, live at [brojesh-ai.github.io/wishlink](https://brojesh-ai.github.io/wishlink/)
+- `teaser.mp4` — a 23-second look at it
 
 Made by [Brajesh Sen](https://github.com/brojesh-ai).
